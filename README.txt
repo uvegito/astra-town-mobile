@@ -1,5 +1,5 @@
 ASTRA TOWN — WILDLANDS CHRONICLES
-Mobile-first 2.5D fantasy survival adventure prototype.
+Mobile-first 2.5D fantasy survival adventure prototype — V2.2 Save Backup update.
 
 WHAT IS INCLUDED
 - Responsive HTML5 Canvas game that runs in modern Android and iOS browsers.
@@ -12,6 +12,7 @@ WHAT IS INCLUDED
 - Nine dungeon portals, nine monster archetypes, ranged attacks, traps and area attacks.
 - XP, levels, 15 skills with 10 ranks each, sword combos, aerial strike, directional dash slash, bow and arcane burst.
 - Synthesized sound effects with a mute toggle.
+- Export and restore a JSON save backup from the Backpack.
 
 RUN ON A COMPUTER
 1. Extract this folder.
@@ -33,7 +34,7 @@ Mobile: left joystick to move; right-side buttons for Attack, Jump, Dash, Bow, U
 Desktop: WASD / arrow keys move, Space jumps, J attacks, K shoots, Shift dashes, E interacts, Q casts Arcane Burst, B opens Backpack, U opens Skills, M opens Map.
 
 SAVING
-Level, XP, inventory, equipment, skill ranks, companion state, quest progress and dungeon completions auto-save in the current browser on that device. Clearing browser site data may erase the save.
+Level, XP, inventory, equipment, skill ranks, companion state, quest progress and dungeon completions auto-save in the current browser on that device. Clearing browser site data may erase the save. In V2.2, open Pack > Save Backup > Download backup to keep a separate copy. To restore, choose the previously exported JSON backup. Restoring replaces the current save on this device; export the current save first if you want to keep it.
 
 SCOPE NOTE
 This is an original 2D/2.5D prototype, not a 3D Palworld clone. Nia is a single-player AI companion, not a networked multiplayer player. This package is a PWA/web project, not a signed Android APK or iOS App Store binary. A native store release and real online multiplayer would require separate platform builds, backend services, accounts and additional production work. All artwork is procedural and original; no external art assets are downloaded.

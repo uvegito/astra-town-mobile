@@ -1,0 +1,17 @@
+ASTRA TOWN V2.2 — SAVE BACKUP
+
+Added:
+- Export the current game save as astra-town-save-backup.json from Pack > Save Backup.
+- Restore a previously exported Astra Town JSON backup from Pack > Save Backup.
+- Basic backup format and save-data validation before restore.
+- Restore confirmation so the current device save is not replaced accidentally.
+- Service-worker cache version updated to v2.2.
+
+Preserved:
+- Existing save key and auto-save behavior.
+- Existing V2.1 game systems, controls, assets and PWA structure.
+
+Important:
+- A backup file is a separate copy; it is not automatically uploaded to the cloud.
+- Keep the downloaded JSON file somewhere safe.
+- Restoring replaces the save currently stored in this browser on this device.
