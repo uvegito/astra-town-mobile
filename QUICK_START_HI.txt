@@ -1,0 +1,26 @@
+ASTRA TOWN — MOBILE QUICK START
+
+1) ZIP ko extract karo. Folder ke andar index.html, manifest.webmanifest, sw.js aur icon files ek saath rehne chahiye.
+2) Computer par test karne ke liye index.html ko Chrome/Edge mein kholo.
+3) Android/iPhone par chalane ke liye poore folder ko HTTPS static hosting par upload karo.
+4) Phone par website kholo:
+   - Android: Chrome menu > Install app / Add to Home screen
+   - iPhone: Safari Share > Add to Home Screen
+
+Same Wi-Fi par computer se phone browser test:
+  python -m http.server 8000 --bind 0.0.0.0
+Phir phone mein http://COMPUTER-IP:8000/ kholo. PWA install/offline support ke liye HTTPS hosting use karo.
+
+MOBILE CONTROLS:
+Left joystick = movement
+ATTACK = sword combo
+JUMP = jump; jump ke dauran attack = aerial strike
+DASH = facing/movement direction mein dash slash
+BOW = arrow shoot
+USE = NPC, resource aur dungeon ke saath interact
+✧ = Arcane Burst
+Pack / Skills / Map = top buttons
+
+Progress isi browser/device mein auto-save hoti hai.
+
+NOTE: Yeh 2D/2.5D playable web/PWA prototype hai. Nia AI companion hai, real online multiplayer player nahi. Yeh signed APK ya iOS App Store binary nahi hai.
