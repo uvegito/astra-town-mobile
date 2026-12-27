@@ -1,0 +1,21 @@
+ASTRA TOWN V2.3 — RESOURCE GATHERING & TOOL PROGRESSION
+
+Added:
+- Iron Pickaxe upgrade in Backpack > Craft & Use.
+- Recipe: 4 iron + 3 wood; requires the Stone Pickaxe.
+- Iron Pickaxe applies two mining damage per interaction.
+- Iron Pickaxe grants +1 additional iron when an iron node is depleted.
+- Slightly improved crystal chance when mining with the Iron Pickaxe.
+
+Compatibility:
+- Existing V2.2 saves remain compatible.
+- Older saves automatically receive ironPickaxe=false.
+- Existing save key, auto-save, JSON backup format and restore flow are preserved.
+
+Preserved:
+- Stone Pickaxe quest and recipe.
+- Existing controls, world, NPCs, quests, combat, skills, companion and PWA assets.
+
+Testing note:
+- JavaScript syntax and ZIP integrity are checked in this build.
+- Please test actual gameplay in Chrome on the Android tablet after deployment.

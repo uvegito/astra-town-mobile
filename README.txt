@@ -1,5 +1,5 @@
 ASTRA TOWN — WILDLANDS CHRONICLES
-Mobile-first 2.5D fantasy survival adventure prototype — V2.2 Save Backup update.
+Mobile-first 2.5D fantasy survival adventure prototype — V2.3 Iron Pickaxe progression update.
 
 WHAT IS INCLUDED
 - Responsive HTML5 Canvas game that runs in modern Android and iOS browsers.
@@ -13,6 +13,7 @@ WHAT IS INCLUDED
 - XP, levels, 15 skills with 10 ranks each, sword combos, aerial strike, directional dash slash, bow and arcane burst.
 - Synthesized sound effects with a mute toggle.
 - Export and restore a JSON save backup from the Backpack.
+- Craft an Iron Pickaxe upgrade for faster mining and an extra iron reward per iron node.
 
 RUN ON A COMPUTER
 1. Extract this folder.
